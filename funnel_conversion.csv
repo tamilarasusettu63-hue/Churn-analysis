@@ -1,0 +1,5 @@
+channel,visitors,signups,paying_customers,visit_to_signup_pct,signup_to_paid_pct
+Organic,52000,2363,709,4.54,30.0
+Paid Search,61000,3008,722,4.93,24.0
+Social,70000,3400,612,4.86,18.0
+Referral,12000,714,357,5.95,50.0

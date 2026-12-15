@@ -1,0 +1,42 @@
+=== Option 1: Short and punchy ===
+Why do customers leave? I dug into 2,400 (synthetic) subscribers to find out. 📉
+
+Lesson 62 of my Data Analytics course: churn analysis and customer KPIs.
+
+🔹 Monthly churn: 4.9%
+🔹 Monthly-contract customers churn 7.5% per month vs 1.3% on two-year plans
+🔹 Social and paid search both come in under 3x LTV:CAC
+🔹 Low logins and repeated support tickets are early warning signs
+
+Built with SQL + Python. (Synthetic practice data, so it shows the method, not a real business.)
+
+#DataAnalytics #Churn #KPIs #SQL #Python #Portfolio
+
+=== Option 2: What I learned ===
+Churn tells you who left. Leading indicators tell you who is about to. 🚦
+
+In my churn analysis project I compared KPIs that confirm (lagging) with signals that predict (leading):
+
+Lagging: churn rate, retention, LTV
+Leading: logins in the last 30 days, support tickets, contract type
+
+Customers with 0-7 logins churned at 8.9% per month vs 4.0% for heavy users. A simple logistic regression using these signals reached 0.73 AUC on held-out data.
+
+Biggest lesson: a few clear KPIs plus one actionable list (the high-risk accounts) beat a dashboard with 30 charts.
+
+What KPIs do you watch for retention? 👇
+
+#DataAnalytics #LearningInPublic #CustomerRetention #SQL #Python
+
+=== Option 3: Business recommendations ===
+If I were the analyst, here's what I'd tell the team. 📊
+
+1️⃣ Push monthly customers toward annual plans: 12-month retention is 40% vs 70% for annual
+2️⃣ Reach out when logins drop below 8 a month or a customer raises 3+ tickets
+3️⃣ Rebalance spend away from channels under 3x LTV:CAC (social 2.5x, paid search 1.9x)
+4️⃣ Track a small dashboard: monthly churn, retention, LTV:CAC, high-risk share
+
+Project (SQL queries, Python script, write-up) is in my portfolio repo. Link in comments.
+Data is synthetic and findings are associations, not proof of cause.
+
+#DataAnalytics #Churn #LTV #CAC #Portfolio #InterviewPrep

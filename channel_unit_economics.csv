@@ -1,0 +1,5 @@
+channel,customers,monthly_churn_pct,ARPU,CAC,LTV,LTV_to_CAC
+Organic,709.0,4.01,525.52,594.36,9164.42,15.42
+Paid Search,722.0,5.46,529.19,3501.54,6780.28,1.94
+Referral,357.0,3.72,524.21,1200.16,9869.71,8.22
+Social,612.0,6.29,532.5,2403.31,5921.84,2.46

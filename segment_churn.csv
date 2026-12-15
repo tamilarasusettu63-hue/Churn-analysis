@@ -1,0 +1,17 @@
+dimension,segment,customers,monthly_churn_pct
+contract,Annual,646,2.62
+contract,Monthly,1418,7.53
+contract,Two-year,336,1.33
+plan,Basic,1085,5.86
+plan,Premium,389,3.35
+plan,Standard,926,4.57
+channel,Organic,709,4.01
+channel,Paid Search,722,5.46
+channel,Referral,357,3.72
+channel,Social,612,6.29
+ticket_group,0,627,4.3
+ticket_group,1-2,1438,4.56
+ticket_group,3+,335,8.16
+login_group,0-7,404,8.88
+login_group,8-14,903,4.64
+login_group,15+,1093,4.01
